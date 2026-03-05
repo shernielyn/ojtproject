@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ec5b13",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#221610",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<title>Announcements | CCISLG</title>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-primary/20 px-6 md:px-10 py-4 bg-background-light dark:bg-background-dark sticky top-0 z-50">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-3 text-primary">
+<span class="material-symbols-outlined text-3xl">hub</span>
+<h2 class="text-slate-900 dark:text-slate-100 text-xl font-bold leading-tight tracking-tight">CCISLG</h2>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary text-sm font-medium transition-colors" href="file:///C:/Users/USER/Downloads/ojt%20project/Home.html">Home</a>
+<a class="text-primary text-sm font-bold border-b-2 border-primary pb-1" href="#">Announcements</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary text-sm font-medium transition-colors" href="#">Events</a>
+</nav>
+</div>
+<div class="flex flex-1 justify-end gap-4 items-center">
+<label class="hidden lg:flex items-center min-w-40 h-10 max-w-64 bg-slate-200 dark:bg-primary/10 rounded-lg px-3 border border-transparent focus-within:border-primary transition-all">
+<span class="material-symbols-outlined text-slate-500 dark:text-primary/60 text-xl">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm text-slate-900 dark:text-slate-100 placeholder:text-slate-500 dark:placeholder:text-slate-400 w-full" placeholder="Search system..." type="text"/>
+</label>
+<button class="flex items-center justify-center rounded-lg size-10 bg-slate-200 dark:bg-primary/10 text-slate-700 dark:text-primary hover:bg-primary/20 transition-colors">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 border-2 border-primary/30" data-alt="User profile avatar of a student" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCNhs6ZaHkbl60fOmDnHdTRPQXmaQrMZuXOdAdOS3ddG_62bYiHWix-Zno3-ZhBbnl8zJMw2ntdRk4TEKZpnH6_qss9yWv8muIeIc3SoKxrt3XqgsqoOX4SZkXXdEaCX8N-DmW6I5JVrGfF8qEGjhW7_0r5skT5IlGA4_l6dScUji9sNk5ibxiLNxo7DUaHlmN1RhBY1qE4UDHJRGLYLEnfLr2M8GqtFqO8KbY0TdAuHgJDiWvlhe12e8VNPJoxOpfaOxK1PPLYWpA");'>
+</div>
+</div>
+</header>
+<main class="flex-1 w-full max-w-[1200px] mx-auto px-6 py-8">
+<div class="flex flex-col gap-4 mb-8">
+<h1 class="text-slate-900 dark:text-slate-100 text-4xl font-black leading-tight tracking-tight">Announcements</h1>
+<p class="text-slate-600 dark:text-slate-400 text-lg max-w-2xl">Stay informed with the latest updates, academic news, and department-specific notices from the CCISLG community.</p>
+</div>
+<div class="flex flex-col md:flex-row gap-4 items-center mb-8 sticky top-[80px] z-40 bg-background-light dark:bg-background-dark py-2">
+<div class="w-full md:flex-1">
+<label class="flex items-center h-12 bg-slate-200 dark:bg-primary/5 rounded-xl px-4 border border-slate-300 dark:border-primary/20 focus-within:border-primary transition-all">
+<span class="material-symbols-outlined text-slate-500 dark:text-primary/60 mr-3">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-base text-slate-900 dark:text-slate-100 placeholder:text-slate-500 dark:placeholder:text-slate-400 w-full" placeholder="Search announcements by title or keyword..." type="text"/>
+</label>
+</div>
+<div class="flex gap-2 w-full md:w-auto overflow-x-auto pb-2 md:pb-0 scrollbar-hide">
+<button class="whitespace-nowrap px-6 py-2 rounded-lg bg-primary text-white text-sm font-bold shadow-lg shadow-primary/20">All Posts</button>
+<a href="file:///C:/Users/USER/Downloads/ojt%20project/css.html" 
+   class="whitespace-nowrap px-6 py-2 rounded-lg bg-slate-200 dark:bg-primary/10 
+          text-slate-700 dark:text-slate-200 text-sm font-medium 
+          hover:bg-primary/20 transition-colors">CSS</a>
+<a href = "file:///C:/Users/USER/Downloads/ojt%20project/sites.html"  class="whitespace-nowrap px-6 py-2 rounded-lg bg-slate-200 dark:bg-primary/10 text-slate-700 dark:text-slate-200 text-sm font-medium hover:bg-primary/20 transition-colors">SITES</a>
+<a href = "file:///C:/Users/USER/Downloads/ojt%20project/iss.html"  class="whitespace-nowrap px-6 py-2 rounded-lg bg-slate-200 dark:bg-primary/10 text-slate-700 dark:text-slate-200 text-sm font-medium hover:bg-primary/20 transition-colors">ISS</a>
+</div>
+</div>
+<div class="grid grid-cols-1 gap-6 @container">
+<div class="flex flex-col @[800px]:flex-row overflow-hidden rounded-xl bg-white dark:bg-primary/5 border border-slate-200 dark:border-primary/10 hover:border-primary/40 transition-all group">
+<div class="w-full @[800px]:w-1/3 aspect-video @[800px]:aspect-auto overflow-hidden">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover group-hover:scale-105 transition-transform duration-500" data-alt="Group of computer science students collaborating in a lab" style='background-image: url("images/css.jpg");'>
+</div>
+</div>
+<div class="flex-1 p-6 flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-2 mb-3">
+<span class="px-2 py-0.5 rounded bg-primary/20 text-primary text-[10px] font-bold uppercase tracking-wider">CS DAYS</span>
+<span class="text-slate-500 dark:text-slate-400 text-xs font-medium uppercase tracking-widest">• March 2, 2026</span>
+</div>
+<h3 class="text-slate-900 dark:text-slate-100 text-xl md:text-2xl font-bold mb-2 group-hover:text-primary transition-colors"> PaliCSahan 2026</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm md:text-base line-clamp-2 mb-4 leading-relaxed">
+𝐖𝐞𝐥𝐥, 𝐓𝐡𝐚𝐭'𝐬 𝐚 𝐖𝐫𝐚𝐩 𝐊𝐎𝐌𝐒𝐀𝐘!
+𝐏𝐚𝐥𝐢𝐂𝐒𝐚𝐡𝐚𝐧: 𝐂𝐒 𝐃𝐚𝐲𝐬 𝟐𝟎𝟐𝟔 has now officially come to a close and man, what a success it has been!
+We of the CSS Community, would like to take this opportunity to extend our deepest gratitude to everyone who put in the appropriate effort to have made this event possible. To the 𝐂𝐒𝐒 𝐎𝐟𝐟𝐢𝐜𝐞𝐫𝐬, your hard work and dedication brought this vision to life. To the 𝐖𝐨𝐫𝐤𝐢𝐧𝐠 𝐂𝐨𝐦𝐦𝐢𝐭𝐭𝐞𝐞 𝐕𝐨𝐥𝐮𝐧𝐭𝐞𝐞𝐫𝐬, thank you for your tireless efforts behind the scenes. To the 𝐂𝐂𝐈𝐒𝐋𝐒𝐆 led by 𝐌𝐬. 𝐋𝐞𝐬𝐥𝐞𝐲 𝐑𝐨𝐬𝐞 𝐅𝐥𝐨𝐫𝐞𝐬, your support was invaluable every step of the way. We thank you our Former CSS President, John Vianney Jandayan as well for suggesting this event’s theme. And of course, to our lively and talented participants as well as to all attendees in every event. Your efforts were the key to paving the track to victory! 
+Of course, we will not forget to give a special mention and thanks to 𝐌𝐬. 𝐑𝐮𝐛𝐢𝐥𝐞𝐞 𝐆𝐚𝐧𝐨𝐲, for your incredible help in hosting the event and keeping the energy high throughout the day. Our heartfelt thanks as well to our CSS Advisor, Mrs. Joanna Victoria Saga – Pitao, CSS Dean Dr. Jaymer Jayoma, BSCS Chairperson Mr. Roland P. Abao for their guidance, support, and positivity in this event.
+None of this would have been possible without you. 𝐏𝐚𝐥𝐢𝐂𝐒𝐚𝐡𝐚𝐧 𝟐𝟎𝟐𝟔 was a success because of every single person who contributed. Thank you, KOMSAY!                                </p>
+</div>
+<div class="flex items-center justify-between mt-auto">
+<div class="flex items-center gap-3">
+<div class="size-8 rounded-full bg-primary/20 flex items-center justify-center text-primary font-bold text-xs uppercase">CSS</div>
+<p class="text-slate-700 dark:text-slate-300 text-sm font-semibold">Computer Science Society</p>
+</div>
+<button class="flex items-center gap-1 text-primary text-sm font-bold hover:underline">
+                                    Read More <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<div class="flex flex-col @[800px]:flex-row overflow-hidden rounded-xl bg-white dark:bg-primary/5 border border-slate-200 dark:border-primary/10 hover:border-primary/40 transition-all group">
+<div class="w-full @[800px]:w-1/3 aspect-video @[800px]:aspect-auto overflow-hidden">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover group-hover:scale-105 transition-transform duration-500" data-alt="Cybersecurity concept image with glowing circuits" style='background-image: url("images/sites.jpg");'>
+</div>
+</div>
+<div class="flex-1 p-6 flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-2 mb-3">
+<span class="px-2 py-0.5 rounded bg-primary/20 text-primary text-[10px] font-bold uppercase tracking-wider">IT DAYS</span>
+<span class="text-slate-500 dark:text-slate-400 text-xs font-medium uppercase tracking-widest">• February 25, 2026</span>
+</div>
+<h3 class="text-slate-900 dark:text-slate-100 text-xl md:text-2xl font-bold mb-2 group-hover:text-primary transition-colors">PalupITay</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm md:text-base line-clamp-2 mb-4 leading-relaxed">
+𝙋𝘼𝙇𝙐𝙋𝙄𝙏𝘼𝙔 2026
+Transported everyone into the thrilling world of Stranger Things with a series of immersive, action-packed games that took place at Caraga State University-Main Campus, Hiraya Grounds throughout the morning and afternoon sessions. 
+Participants stepped into the Upside Down, facing a mix of mind-bending puzzles, physical challenges, and mysterious encounters that kept everyone on their toes. The atmosphere was electric, with nods to the iconic Stranger Things universe, from eerie decorations to surprise twists that no one saw coming. 
+With every game more intense than the last, it set the bar high for future events—this is just the beginning of an unforgettable journey!
+                              </p>
+</div>
+<div class="flex items-center justify-between mt-auto">
+<div class="flex items-center gap-3">
+<div class="size-8 rounded-full bg-primary/20 flex items-center justify-center text-primary font-bold text-xs uppercase">SITES</div>
+<p class="text-slate-700 dark:text-slate-300 text-sm font-semibold">Society of Information Technology Students</p>
+</div>
+<button class="flex items-center gap-1 text-primary text-sm font-bold hover:underline">
+                                    Read More <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<div class="flex flex-col @[800px]:flex-row overflow-hidden rounded-xl bg-white dark:bg-primary/5 border border-slate-200 dark:border-primary/10 hover:border-primary/40 transition-all group">
+<div class="w-full @[800px]:w-1/3 aspect-video @[800px]:aspect-auto overflow-hidden">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover group-hover:scale-105 transition-transform duration-500" data-alt="Data analytics dashboard displayed on a laptop screen" style='background-image: url("images/is.jpg");'>
+</div>
+</div>
+<div class="flex-1 p-6 flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-2 mb-3">
+<span class="px-2 py-0.5 rounded bg-primary/20 text-primary text-[10px] font-bold uppercase tracking-wider">IS DAYS</span>
+<span class="text-slate-500 dark:text-slate-400 text-xs font-medium uppercase tracking-widest">• January 29, 2026</span>
+</div>
+<h3 class="text-slate-900 dark:text-slate-100 text-xl md:text-2xl font-bold mb-2 group-hover:text-primary transition-colors">ISS DAYS</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm md:text-base line-clamp-2 mb-4 leading-relaxed">
+𝑫𝑼𝒀𝑶𝑮 2025: 𝑪𝒂𝒓𝑺𝑼‑𝑰𝑺𝑺’ 𝑭𝒊𝒓𝒔𝒕 𝑮𝒆𝒏𝒆𝒓𝒂𝒍 𝑨𝒔𝒔𝒆𝒎𝒃𝒍𝒚 — 𝑨 𝑽𝒊𝒓𝒕𝒖𝒂𝒍 𝑺𝒖𝒄𝒄𝒆𝒔𝒔!
+The 1st General Assembly of the Caraga State University - Information System Society. Even though everything was held virtually, your energy, cooperation, and active involvement turned our gathering into a rich experience. From smooth coordination to thoughtful contributions, this assembly proved that distance can’t dampen passion. Here’s to more united efforts, stronger commitment, and greater achievements ahead! We are beyond grateful! 🙌 Thank you to every member, officer, and participant who made our DUYOG 2025 not only possible but truly meaningful.                                </p>
+</div>
+<div class="flex items-center justify-between mt-auto">
+<div class="flex items-center gap-3">
+<div class="size-8 rounded-full bg-primary/20 flex items-center justify-center text-primary font-bold text-xs uppercase">ISS</div>
+<p class="text-slate-700 dark:text-slate-300 text-sm font-semibold">Information Systems Society</p>
+</div>
+<button class="flex items-center gap-1 text-primary text-sm font-bold hover:underline">
+                                    Read More <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-12 flex justify-center">
+<nav class="flex items-center gap-2">
+<button class="size-10 flex items-center justify-center rounded-lg border border-slate-300 dark:border-primary/20 text-slate-500 hover:border-primary hover:text-primary transition-all">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="size-10 flex items-center justify-center rounded-lg bg-primary text-white font-bold">1</button>
+<button class="size-10 flex items-center justify-center rounded-lg border border-slate-300 dark:border-primary/20 text-slate-600 dark:text-slate-400 hover:border-primary hover:text-primary transition-all">2</button>
+<button class="size-10 flex items-center justify-center rounded-lg border border-slate-300 dark:border-primary/20 text-slate-600 dark:text-slate-400 hover:border-primary hover:text-primary transition-all">3</button>
+<span class="px-2 text-slate-400">...</span>
+<button class="size-10 flex items-center justify-center rounded-lg border border-slate-300 dark:border-primary/20 text-slate-600 dark:text-slate-400 hover:border-primary hover:text-primary transition-all">12</button>
+<button class="size-10 flex items-center justify-center rounded-lg border border-slate-300 dark:border-primary/20 text-slate-500 hover:border-primary hover:text-primary transition-all">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</nav>
+</div>
+</main>
+<footer class="mt-auto py-10 px-6 border-t border-slate-200 dark:border-primary/10">
+<div class="max-w-[1200px] mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="flex items-center gap-3 opacity-60">
+<span class="material-symbols-outlined text-primary text-2xl">hub</span>
+<p class="text-slate-600 dark:text-slate-400 text-sm">© 2026 CCISLG Announcement Management System</p>
+</div>
+<div class="flex gap-6">
+<a class="text-slate-500 hover:text-primary transition-colors text-sm" href="#">Privacy Policy</a>
+<a class="text-slate-500 hover:text-primary transition-colors text-sm" href="#">Help Center</a>
+<a class="text-slate-500 hover:text-primary transition-colors text-sm" href="#">Contact</a>
+</div>
+</div>
+</footer>
+</div>
+</div>
+</body></html>

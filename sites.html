@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#170a8fee",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#181311",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<title>SITES Dashboard</title>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 antialiased">
+<div class="flex h-screen overflow-hidden">
+<!-- Sidebar Navigation -->
+<aside class="w-64 flex flex-col border-r border-primary/10 bg-background-light dark:bg-background-dark h-full">
+<div class="p-6 flex flex-col h-full">
+<!-- Branding/User Profile -->
+<div class="flex items-center gap-3 mb-8">
+<div class="h-10 w-10 rounded-full bg-primary/20 flex items-center justify-center border border-primary/30 overflow-hidden">
+<img class="h-full w-full object-cover" data-alt="User profile avatar with minimalist icon" src="images/siteslogo.jpg"/>
+</div>
+<div class="flex flex-col">
+<h1 class="text-sm font-bold text-slate-900 dark:text-slate-100">Society of Information Technology Students</h1>
+</div>
+</div>
+<!-- Navigation Links -->
+<nav class="flex-1 flex flex-col gap-1">
+<div class="mt-4">
+<div class="flex items-center gap-3 px-3 py-2 rounded-lg bg-primary text-white shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined text-[22px] fill-1">person</span>
+<span class="text-sm font-bold">PROFILE</span>
+</div>
+<!-- Sub-menu -->
+<div class="ml-9 mt-2 flex flex-col gap-1 border-l border-primary/20">
+<a class="flex items-center gap-3 px-4 py-2 text-white bg-primary/10 border-l-2 border-primary -ml-[1px] text-sm font-bold transition-colors" href="file:///C:/Users/USER/Downloads/ojt%20project/annoucement.html">
+     Home</a>
+<a class="flex items-center gap-3 px-4 py-2 text-white bg-primary/10 border-l-2 border-primary -ml-[1px] text-sm font-bold transition-colors" href="file:///C:/Users/USER/Downloads/ojt%20project/annoucement.html">
+     Announcement</a>
+ <a class="flex items-center gap-3 px-4 py-2 text-white bg-primary/10 border-l-2 border-primary -ml-[1px] text-sm font-bold transition-colors" href="file:///C:/Users/USER/Downloads/ojt%20project/login.html">
+    Log out</a>
+</div>
+</div>
+</nav>
+<!-- Bottom Sidebar Links -->
+<div class="mt-auto pt-6 flex flex-col gap-1">
+</div>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="flex-1 flex flex-col overflow-hidden bg-background-light dark:bg-[#1c1614]">
+<!-- Header -->
+<header class="flex items-center justify-between px-8 py-4 border-b border-primary/10 bg-background-light dark:bg-background-dark/50 backdrop-blur-md">
+<div class="flex items-center gap-3">
+<div class="p-2 rounded-lg bg-primary/10 text-primary">
+<span class="material-symbols-outlined">terminal</span>
+</div>
+<h2 class="text-xl font-bold tracking-tight">SITES Dashboard</h2>
+</div>
+<div class="flex items-center gap-4">
+<div class="relative hidden md:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-lg">search</span>
+<input class="w-64 pl-10 pr-4 py-2 rounded-lg bg-slate-100 dark:bg-primary/5 border border-transparent focus:border-primary/50 focus:ring-0 text-sm transition-all outline-none" placeholder="Search announcements..." type="text"/>
+</div>
+<button class="p-2 rounded-lg hover:bg-white/10 transition-colors text-slate-600 dark:text-slate-400">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<div class="h-8 w-8 rounded-full bg-primary flex items-center justify-center text-xs font-bold text-white">
+                         SITES
+                    </div>
+</div>
+</header>
+<!-- Content -->
+<div class="flex-1 overflow-y-auto p-8">
+<!-- Hero Section -->
+<div class="mb-8 flex flex-col gap-2">
+<h3 class="text-3xl font-bold tracking-tight text-slate-900 dark:text-slate-50">Information Technology Announcements</h3>
+<p class="text-slate-500 dark:text-slate-400 max-w-2xl">Stay updated with the latest academic updates specifically curated for the SITES Organization</p>
+</div>
+<!-- Active Filter Tab -->
+<div class="mb-6 flex border-b border-primary/10">
+<div class="border-b-2 border-primary px-6 py-3">
+<span class="text-sm font-bold text-white tracking-wide uppercase">Society for Information Technology Students</span>
+</div>
+</div><div class="mb-8 p-6 rounded-xl bg-white dark:bg-primary/5 border border-primary/10 shadow-sm">
+<div class="flex gap-4">
+<div class="h-10 w-10 rounded-full bg-primary/20 flex-shrink-0 overflow-hidden border border-primary/30">
+<img alt="User profile" class="h-full w-full object-cover" src="images/siteslogo.jpg"/>
+</div>
+<div class="flex-1">
+<textarea class="w-full bg-transparent border-none focus:ring-0 text-slate-900 dark:text-slate-100 placeholder-slate-400 text-lg resize-none" placeholder="What's the latest update for the SITES Students?" rows="3"></textarea>
+<div class="mt-4 flex items-center justify-between border-t border-white pt-4">
+<div class="flex gap-2">
+<button class="flex items-center gap-2 px-3 py-1.5 rounded-lg text-slate-600 dark:text-slate-400 hover:bg-white/10 hover:text-white transition-colors text-sm font-medium">
+<span class="material-symbols-outlined text-xl">image</span>
+                        Add Image
+                    </button>
+<button class="flex items-center gap-2 px-3 py-1.5 rounded-lg text-slate-600 dark:text-slate-400 hover:bg-white/10 hover:text-primary transition-colors text-sm font-medium">
+<span class="material-symbols-outlined text-xl">attachment</span>
+                        Attach File
+                    </button>
+</div>
+<button class="px-6 py-2 bg-primary hover:bg-primary/90 text-white text-sm font-bold rounded-lg transition-all shadow-lg shadow-primary/20 flex items-center gap-2">
+                    Post Announcement
+                    <span class="material-symbols-outlined text-sm">send</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Announcements Feed -->
+<div class="grid gap-6">
+<!-- Featured Announcement Card -->
+<div class="group relative flex flex-col lg:flex-row overflow-hidden rounded-xl bg-white dark:bg-primary/5 border border-primary/10 shadow-sm hover:shadow-primary/5 transition-all">
+<div class="lg:w-2/5 h-48 lg:h-auto overflow-hidden">
+<div class="h-full w-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Digital grid pattern with glowing orange highlights" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCCieD71N30oaU96hE4jvGtqvbNnL2x7dP8gSgZzG3KNFioWfc92zvKdm2H1TFblmPb1RqylU6NleMQvYPYduJv-H3bs6n_jJjuXDe43otYgojGVM6cyXIydeDA-24rD20D9Blx27De3M239Rt56g4G6AtsUntv-Yxc9s4bmknsWujzWP-v1ho64csKpZ_MNptMWOe8RXEK9ZKustOLJSvumbxlxZT2alc2e3j-B3Q3_wU8MpVOaRkuVtwy2FbLF0MzKySYBp_JNTc');">
+</div>
+</div>
+<div class="flex-1 p-6 flex flex-col justify-center">
+<div class="flex items-center gap-2 mb-3">
+<span class="px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider bg-primary text-white">Featured</span>
+<span class="text-xs text-slate-500 dark:text-slate-400 flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">calendar_today</span>
+                                    May 15, 2024
+                                </span>
+</div>
+<h4 class="text-2xl font-bold mb-2 group-hover:text-primary transition-colors">Annual IT Symposium 2024</h4>
+<p class="text-slate-600 dark:text-slate-400 mb-6 leading-relaxed">
+                                Join us for a full day of innovation, where senior students and faculty present groundbreaking research in AI, Cybersecurity, and Software Architecture. Keynote speakers from leading tech firms will be in attendance.
+                            </p>
+<div class="flex flex-wrap items-center justify-between gap-4 mt-auto">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2 text-sm text-slate-500 dark:text-slate-400">
+<span class="material-symbols-outlined text-primary text-sm">location_on</span>
+<span>Main University Hall</span>
+</div>
+<div class="flex items-center gap-2 text-sm text-slate-500 dark:text-slate-400">
+<span class="material-symbols-outlined text-primary text-sm">schedule</span>
+<span>09:00 AM - 05:00 PM</span>
+</div>
+</div>
+<button class="px-6 py-2.5 bg-primary hover:bg-primary/90 text-white text-sm font-bold rounded-lg transition-all shadow-lg shadow-primary/20 flex items-center gap-2 group/btn">
+                                    Register Now
+                                    <span class="material-symbols-outlined text-sm group-hover/btn:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Regular Announcement 1 -->
+<div class="p-6 rounded-xl bg-white dark:bg-primary/5 border border-primary/5 hover:border-white transition-all flex flex-col md:flex-row gap-6">
+<div class="h-24 w-24 rounded-lg bg-primary/10 flex-shrink-0 flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-4xl">code_off</span>
+</div>
+<div class="flex-1">
+<div class="flex items-center justify-between mb-2">
+<h5 class="text-lg font-bold">New Python Advanced Course Electives</h5>
+<span class="text-xs font-medium text-slate-500 dark:text-slate-400">2 days ago</span>
+</div>
+<p class="text-slate-600 dark:text-slate-400 text-sm mb-4">
+                                Registration for the 'Advanced Machine Learning with Python' elective is now open for third-year IT students. Limited seats available for the Fall semester.
+                            </p>
+<div class="flex items-center gap-4">
+<button class="text-primary text-sm font-bold flex items-center gap-1 hover:underline">
+                                    View Syllabus <span class="material-symbols-outlined text-xs">open_in_new</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Regular Announcement 2 -->
+<div class="p-6 rounded-xl bg-white dark:bg-primary/5 border border-primary/5 hover:border-white transition-all flex flex-col md:flex-row gap-6">
+<div class="h-24 w-24 rounded-lg bg-primary/10 flex-shrink-0 flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-4xl">groups</span>
+</div>
+<div class="flex-1">
+<div class="flex items-center justify-between mb-2">
+<h5 class="text-lg font-bold">Hackathon 2026: Cyber-Defense Challenge</h5>
+<span class="text-xs font-medium text-slate-500 dark:text-slate-400">1 week ago</span>
+</div>
+<p class="text-slate-600 dark:text-slate-400 text-sm mb-4">
+                                Form your teams for the upcoming 48-hour hackathon. This year's focus is on securing decentralized networks. Prize pool includes internships at top security firms.
+                            </p>
+<div class="flex items-center gap-4">
+<button class="text-primary text-sm font-bold flex items-center gap-1 hover:underline">
+                                    Team Registration <span class="material-symbols-outlined text-xs">group_add</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>
