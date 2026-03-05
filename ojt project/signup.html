@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CSUCCIS Sign Up | Faculty &amp; Staff Portal</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ec5b13",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#221610",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 antialiased">
+<!-- Background Wrapper -->
+<div class="relative min-h-screen w-full flex items-center justify-center p-4 bg-cover bg-center" data-alt="Modern university campus building with glass facade" style="background-image: url('images/ccis1.png');">
+<!-- Dark Overlay -->
+<div class="absolute inset-0 bg-background-dark/50 backdrop-blur-sm"></div>
+<!-- Main Content Container -->
+<div class="relative z-10 w-full max-w-lg">
+<!-- Logo Section -->
+<div class="flex flex-col items-center mb-8">
+<div class="w-24 h-24 mb-4">
+<img alt="CSUCCIS Official Logo" class="w-full h-full object-contain" data-alt="College of Computing and Information Sciences logo" src="images/logo-modified.png"/>
+</div>
+<h1 class="text-3xl font-bold tracking-tight text-slate-100">CSU<span class="text-primary">CCIS</span></h1>
+<p class="text-slate-400 mt-1">Faculty &amp; Staff Portal</p>
+</div>
+<!-- Sign Up Form Card -->
+<div class="bg-background-dark/60 border border-primary/20 backdrop-blur-md rounded-xl p-8 shadow-2xl">
+<div class="mb-6">
+<h2 class="text-2xl font-bold text-slate-100">Create Your Account</h2>
+<p class="text-slate-400 text-sm">Join the Computing and Information Sciences Community</p>
+</div>
+<form action="#" class="space-y-4">
+<!-- Full Name -->
+<div class="flex flex-col gap-1.5">
+<label class="text-sm font-medium text-slate-300 ml-1">Full Name</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-500 text-xl">person</span>
+<input class="w-full bg-background-dark/40 border border-primary/20 rounded-lg py-3 pl-11 pr-4 text-slate-100 focus:ring-2 focus:ring-primary focus:border-transparent transition-all placeholder:text-slate-600" placeholder="John Doe" type="text"/>
+</div>
+</div>
+<!-- Email Address -->
+<div class="flex flex-col gap-1.5">
+<label class="text-sm font-medium text-slate-300 ml-1">Email Address</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-500 text-xl">mail</span>
+<input class="w-full bg-background-dark/40 border border-primary/20 rounded-lg py-3 pl-11 pr-4 text-slate-100 focus:ring-2 focus:ring-primary focus:border-transparent transition-all placeholder:text-slate-600" placeholder="name@csu.edu.ph" type="email"/>
+</div>
+</div>
+<!-- Position Dropdown -->
+<div class="flex flex-col gap-1.5">
+<label class="text-sm font-medium text-slate-300 ml-1">Position</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-500 text-xl">badge</span>
+<select class="w-full bg-background-dark/40 border border-primary/20 rounded-lg py-3 pl-11 pr-4 text-slate-100 focus:ring-2 focus:ring-primary focus:border-transparent transition-all appearance-none">
+<option disabled="" selected="" value="">Select your position</option>
+<option value="it_instructor">IT INSTRUCTOR</option>
+<option value="is_instructor">IS INSTRUCTOR</option>
+<option value="cs_instructor">CS INSTRUCTOR</option>
+<option value="ccislg_officer">CCISLG OFFICER</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-slate-500 pointer-events-none">expand_more</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<!-- Password -->
+<div class="flex flex-col gap-1.5">
+<label class="text-sm font-medium text-slate-300 ml-1">Password</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-500 text-xl">lock</span>
+<input class="w-full bg-background-dark/40 border border-primary/20 rounded-lg py-3 pl-11 pr-4 text-slate-100 focus:ring-2 focus:ring-primary focus:border-transparent transition-all placeholder:text-slate-600" placeholder="••••••••" type="password"/>
+</div>
+</div>
+<!-- Confirm Password -->
+<div class="flex flex-col gap-1.5">
+<label class="text-sm font-medium text-slate-300 ml-1">Confirm Password</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-500 text-xl">verified_user</span>
+<input class="w-full bg-background-dark/40 border border-primary/20 rounded-lg py-3 pl-11 pr-4 text-slate-100 focus:ring-2 focus:ring-primary focus:border-transparent transition-all placeholder:text-slate-600" placeholder="••••••••" type="password"/>
+</div>
+</div>
+</div>
+<!-- Sign Up Button -->
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 rounded-lg shadow-lg shadow-primary/20 transition-all transform active:scale-[0.98] mt-4 flex items-center justify-center gap-2" type="submit">
+<span>Sign Up</span>
+<span class="material-symbols-outlined text-lg">app_registration</span>
+</button>
+</form>
+<!-- Footer Link -->
+<div class="mt-8 pt-6 border-t border-primary/10 text-center">
+<p class="text-slate-400">
+                        Already have an account? 
+                        <a class="text-primary font-semibold hover:underline decoration-2 underline-offset-4 ml-1" href="file:///C:/Users/USER/Downloads/ojt%20project/login.html">Login</a>
+</p>
+</div>
+</div>
+<!-- Minimal Footer -->
+<div class="mt-8 text-center text-slate-500 text-xs">
+<p>© 2026 College of Computing and Information Sciences. All rights reserved.</p>
+</div>
+</div>
+</div>
+</body></html>

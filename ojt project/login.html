@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CSUCCIS - Login</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ec5b13",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#221610",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen">
+<div class="relative min-h-screen w-full flex items-center justify-center bg-cover bg-center bg-no-repeat" data-alt="Modern university campus building at sunset with digital overlays" style="background-image: url('images/Modern\ commercial\ building\ under\ clear\ sky.png');">
+<!-- Dark Overlay -->
+<div class="absolute inset-0 bg-background-dark/50 backdrop-blur-sm"></div>
+<div class="relative z-10 w-full max-w-md px-6 py-12">
+<!-- Header/Logo Section -->
+<div class="flex flex-col items-center mb-10">
+<div class="w-24 h-24 mb-6 rounded-full bg-primary/10 flex items-center justify-center p-2 border border-primary/20">
+<img alt="CSUCCIS Logo" class="w-full h-full object-contain" data-alt="College of Computing and Information Sciences official logo" src="images/logo-modified.png"/>
+</div>
+<h1 class="text-3xl font-bold tracking-tight text-slate-100 text-center">CSUCCIS</h1>
+<p class="text-slate-400 mt-2 text-center font-medium">College of Computing and Information Sciences</p>
+</div>
+<!-- Login Form Card -->
+<div class="bg-background-dark/40 border border-primary/10 backdrop-blur-md rounded-xl p-8 shadow-2xl">
+<form class="space-y-5">
+<!-- Email Field -->
+<div>
+<label class="block text-sm font-medium text-slate-300 mb-1.5 ml-1">Email Address</label>
+<div class="relative group">
+<div class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-slate-500 group-focus-within:text-primary transition-colors">
+<span class="material-symbols-outlined text-[20px]">mail</span>
+</div>
+<input class="block w-full pl-11 pr-4 py-3 bg-background-dark/50 border border-slate-700 rounded-lg text-slate-100 placeholder:text-slate-500 focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary transition-all" placeholder="name@university.edu" type="email"/>
+</div>
+</div>
+<!-- Password Field -->
+<div>
+<label class="block text-sm font-medium text-slate-300 mb-1.5 ml-1">Password</label>
+<div class="relative group">
+<div class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-slate-500 group-focus-within:text-primary transition-colors">
+<span class="material-symbols-outlined text-[20px]">lock</span>
+</div>
+<input class="block w-full pl-11 pr-12 py-3 bg-background-dark/50 border border-slate-700 rounded-lg text-slate-100 placeholder:text-slate-500 focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary transition-all" placeholder="••••••••" type="password"/>
+<button class="absolute inset-y-0 right-0 pr-3.5 flex items-center text-slate-500 hover:text-slate-300" type="button">
+<span class="material-symbols-outlined text-[20px]">visibility</span>
+</button>
+</div>
+</div>
+<!-- Position Dropdown -->
+<div>
+<label class="block text-sm font-medium text-slate-300 mb-1.5 ml-1">Position</label>
+<div class="relative group">
+<div class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-slate-500 group-focus-within:text-primary transition-colors">
+<span class="material-symbols-outlined text-[20px]">badge</span>
+</div>
+<select class="block w-full pl-11 pr-10 py-3 bg-background-dark/50 border border-slate-700 rounded-lg text-slate-100 appearance-none focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary transition-all cursor-pointer">
+<option disabled="" selected="" value="">Select your position</option>
+<option value="it_instructor">IT INSTRUCTOR</option>
+<option value="is_instructor">IS INSTRUCTOR</option>
+<option value="cs_instructor">CS INSTRUCTOR</option>
+<option value="ccislg_officer">CCISLG OFFICER</option>
+</select>
+<div class="absolute inset-y-0 right-0 pr-3.5 flex items-center pointer-events-none text-slate-500">
+<span class="material-symbols-outlined">expand_more</span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between py-1">
+<div class="flex items-center">
+<input class="h-4 w-4 rounded border-slate-700 bg-background-dark/50 text-primary focus:ring-primary/50" id="remember-me" type="checkbox"/>
+<label class="ml-2 block text-sm text-slate-400" for="remember-me">Remember me</label>
+</div>
+<a class="text-sm font-medium text-primary hover:text-primary/80 transition-colors" href="#">Forgot password?</a>
+</div>
+<!-- Login Button -->
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-3.5 px-4 rounded-lg shadow-lg shadow-primary/20 transform transition-all active:scale-[0.98] mt-2 flex items-center justify-center gap-2" type="submit">
+<span>Login to Portal</span>
+<span class="material-symbols-outlined text-[20px]">login</span>
+</button>
+<!-- Sign Up Link -->
+<div class="text-center mt-6">
+<p class="text-slate-400 text-sm">
+                            Don't have an account? 
+                            <a class="text-primary font-semibold hover:underline decoration-2 underline-offset-4 ml-1" href="file:///C:/Users/USER/Downloads/ojt%20project/signup.html">Sign Up</a>
+</p>
+</div>
+</form>
+</div>
+<!-- Footer Info -->
+<footer class="mt-12 text-center">
+<p class="text-slate-500 text-xs uppercase tracking-widest font-medium">
+                    © 2026 CSUCCIS Announcement Management System
+                </p>
+<div class="flex justify-center gap-4 mt-4">
+<a class="text-slate-500 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined text-[18px]">help</span></a>
+<a class="text-slate-500 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined text-[18px]">policy</span></a>
+<a class="text-slate-500 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined text-[18px]">language</span></a>
+</div>
+</footer>
+</div>
+</div>
+</body></html>
